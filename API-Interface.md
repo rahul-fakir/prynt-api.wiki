@@ -134,9 +134,14 @@
 	        "handle": "user_1_profile_1_handle_usr1hndl",
 	        "profileName": "user_1_profile_1_name_Social",
 	        "accounts": {
-    	        	"Email": "(1): user1@domain.com",
-	         	"Instagram": "(2): user_1_insta",
-		        "Snapchat": "(3): user_1_snap"
+                        1: {
+                            "service": "Email",
+                            "handle": "user1@gmail.com"
+                        },
+                        2: { 
+                            "service": "Instagram",
+                            "handle": "user_insta_handle"
+                        }
 	        }
         }
 }
@@ -152,9 +157,14 @@
         "usersName": "New User",
         "user": "user_1_ID",
         "accounts": {
-            "Email": "(1): user1@domain.com",
-            "Instagram": "(2): user_1_insta",
-            "Snapchat": "(3): user_1_snap"
+                    1: {
+                        "service": "Email",
+                        "handle": "user1@gmail.com"
+                    },
+                    2: { 
+                        "service": "Instagram",
+                        "handle": "user_insta_handle"
+                    }
         },
         "id": "5b58ff0d61189a287b1f9aed"
     }
@@ -187,9 +197,14 @@
         "usersName": "New User",
         "user": "user_1_ID",
         "accounts": {
-            "Email": "(1): user1@domain.com",
-            "Instagram": "(2): user_1_insta",
-            "Snapchat": "(3): user_1_snap"
+                1: {
+                    "service": "Email",
+                    "handle": "user1@gmail.com"
+                },
+                2: { 
+                    "service": "Instagram",
+                    "handle": "user_insta_handle"
+                }
         },
         "id": "5b58ff0d61189a287b1f9aed"
     }
@@ -222,9 +237,14 @@
             "usersName": "New User",
             "user": "user_1_ID",
             "accounts": {
-                "Email": "(1): user1@domain.com",
-                "Instagram": "(2): user_1_insta",
-                "Snapchat": "(3): user_1_snap"
+                1: {
+                     "service": "Email",
+                     "handle": "user1@gmail.com"
+                },
+                2: { 
+                     "service": "Instagram",
+                     "handle": "user_insta_handle"
+                }
             },
             "id": "5b58ff0d61189a287b1f9aed"
         },
@@ -234,9 +254,14 @@
             "usersName": "New User",
             "user": "user_1_ID",
             "accounts": {
-                "Email": "(1): user1@domain.com",
-                "Instagram": "(2): user_1_insta",
-                "Snapchat": "(3): user_1_snap"
+                1: {
+                     "service": "Email",
+                     "handle": "user1@gmail.com"
+                },
+                2: { 
+                     "service": "Instagram",
+                     "handle": "user_insta_handle"
+                }
             },
             "id": "5b59001161189a287b1f9aef"
         }
@@ -257,10 +282,14 @@
 	        "id": "user_1_ID",
                 "profileName": "user_1_profile_1_name_NEW_Social",
                 "accounts": {
-                        "Email": "(1): user1@domain.com",
-                        "Instagram": "(2): user_1_insta",
-                        "Facebook": "(3): user_facebook_replaces_snap",
-                        "New": "(4): new_account"
+                    1: {
+                         "service": "Email",
+                         "handle": "user1@gmail.com"
+                    },
+                    2: { 
+                         "service": "Instagram",
+                         "handle": "user_insta_handle"
+                    }
                 },
                 "profileId": "5b58ff0d61189a287b1f9aed"
         }
@@ -276,10 +305,14 @@
         "profileName": "user_1_profile_1_name_NEW_Social",
         "usersName": "New User",
         "accounts": {
-            "Email": "(1): user1@domain.com",
-            "Instagram": "(2): user_1_insta",
-            "Facebook": "(3): user_facebook_replaces_snap",
-            "New": "(4): new_account"
+                1: {
+                     "service": "Email",
+                     "handle": "user1@gmail.com"
+                },
+                2: { 
+                     "service": "Instagram",
+                     "handle": "user_insta_handle"
+                }
         },
         "id": "5b58ff0d61189a287b1f9aed"
     }
@@ -340,6 +373,7 @@
         "primaryName": "user_1_profile_1_name_NEW_Social",
         "primaryProfileId": "5b58ff0d61189a287b1f9aed",
         "primaryUsersName": "New User",
+        "primaryUser": "user_1_ID",
         "state": "PENDING",
         "secondaryApproval": false,
         "id": "5b5903ec61189a287b1f9af1"
@@ -348,7 +382,7 @@
 ```
 
 #### Complete a transaction
-```secondaryApproval``` can be tru or false. If tre, the ```profileId``` the user whishes to share must also be included
+```secondaryApproval``` can be true or false. If tre, the ```profileId``` the user whishes to share must also be included
 
 ```/transaction/complete```
 ##### Request
@@ -377,11 +411,13 @@
         "primaryName": "user_1_profile_1_name_NEW_Social",
         "primaryProfileId": "5b58ff0d61189a287b1f9aed",
         "primaryUsersName": "New User",
+        "primaryUser": "user_1_ID",
         "secondaryApproval": true,
         "secondaryHandle": "user_2_profile_2_handle_usr2hndl",
         "secondaryName": "user_2_profile_2_name_Social",
         "secondaryProfileId": "5b58ff7b61189a287b1f9aee",
         "secondaryUsersName": "User",
+        "secondaryUser": "user_2_ID",
         "state": "COMPLETE",
         "id": "5b5903ec61189a287b1f9af1"
     },
@@ -390,10 +426,14 @@
         "profileName": "user_1_profile_1_name_NEW_Social",
         "usersName": "New User",
         "accounts": {
-            "Email": "(1): user1@domain.com",
-            "Instagram": "(2): user_1_insta",
-            "Facebook": "(3): user_facebook_replaces_snap",
-            "New": "(4): new_account"
+                1: {
+                     "service": "Email",
+                     "handle": "user1@gmail.com"
+                },
+                2: { 
+                     "service": "Instagram",
+                     "handle": "user_insta_handle"
+                }
         }
     },
     "secondaryProfile": {
@@ -401,9 +441,14 @@
         "profileName": "user_2_profile_2_name_Social",
         "usersName": "User",
         "accounts": {
-            "Email": "(1): user2@domain.com",
-            "Instagram": "(2): user_2_insta",
-            "Snapchat": "(3): user_2_snap"
+                1: {
+                     "service": "Email",
+                     "handle": "user1@gmail.com"
+                },
+                2: { 
+                     "service": "Instagram",
+                     "handle": "user_insta_handle"
+                }
         }
     }
 }
@@ -432,17 +477,59 @@
     "transaction": {
         "primaryApproval": true,
         "primaryHandle": "user_1_profile_1_handle_usr1hndl",
-        "primaryName": "user_1_profile_1_name_NEW_Social",
-        "primaryProfileId": "5b58ff0d61189a287b1f9aed",
-        "primaryUsersName": "New User",
+        "primaryName": "user_1_profile_1_name_Social",
+        "primaryProfileId": "5b5dd88e15f24630a8258cb0",
+        "primaryUsersName": "User",
+        "primaryUser": "user_1_ID",
         "secondaryApproval": true,
-        "secondaryHandle": "user_2_profile_2_handle_usr2hndl",
-        "secondaryName": "user_2_profile_2_name_Social",
-        "secondaryProfileId": "5b58ff7b61189a287b1f9aee",
+        "secondaryHandle": "user_1_psrofile_1_handle_usr1hndl",
+        "secondaryName": "user_1_profile_1_name_Social",
+        "secondaryProfileId": "5b5dd8ea15f24630a8258cb3",
         "secondaryUsersName": "User",
+        "secondaryUser": "user_2_ID",
         "state": "COMPLETE",
+        "createdAt": "2018-07-29T15:09:58.695Z",
+        "updatedAt": "2018-07-29T15:11:41.845Z",
         "id": "5b5903ec61189a287b1f9af1"
-    }
+    },
+    "primaryProfile": {
+        "handle": "user_1_profile_1_handle_usr1hndl",
+        "profileName": "user_1_profile_1_name_Social",
+        "usersName": "User",
+        "user": "user_1_ID",
+        "accounts": {
+            "Email": {
+                "ranking": 1,
+                "handle": "user1@gmail.com"
+            },
+            "instagram": {
+                "ranking": 2,
+                "handle": "user1_insta"
+            }
+        },
+        "createdAt": "2018-07-29T15:09:02.056Z",
+        "updatedAt": "2018-07-29T15:09:02.056Z"
+    },
+    "secondaryProfile": {
+        "handle": "user_1_psrofile_1_handle_usr1hndl",
+        "profileName": "user_1_profile_1_name_Social",
+        "usersName": "User",
+        "user": "user_2_ID",
+        "accounts": {
+            "Email": {
+                "ranking": 1,
+                "handle": "user1@gmail.com"
+            },
+            "instagram": {
+                "ranking": 2,
+                "handle": "user1_insta"
+            }
+        },
+        "createdAt": "2018-07-29T15:10:34.687Z",
+        "updatedAt": "2018-07-29T15:10:34.687Z"
+    },
+    "userIs": "SECONDARY"
+        
 }
 ```
 
@@ -465,44 +552,63 @@
 ```
 {
     "status": true,
-    "transaction": [
+    "transactions": [
         {
-            "primaryApproval": true,
-            "primaryHandle": "user_1_profile_1_handle_usr1hndl",
-            "primaryName": "user_1_profile_1_name_NEW_Social",
-            "primaryProfileId": "5b58ff0d61189a287b1f9aed",
-            "primaryUsersName": "New User",
-            "secondaryApproval": true,
-            "secondaryHandle": "user_2_profile_2_handle_usr2hndl",
-            "secondaryName": "user_2_profile_2_name_Social",
-            "secondaryProfileId": "5b58ff7b61189a287b1f9aee",
-            "secondaryUsersName": "User",
-            "state": "COMPLETE",
-            "id": "5b5903ec61189a287b1f9af1"
-        },
-        {
-            "primaryApproval": true,
-            "primaryHandle": "user_1_profile_1_handle_usr1hndl",
-            "primaryName": "user_1_profile_1_name_NEW_Social",
-            "primaryProfileId": "5b58ff0d61189a287b1f9aed",
-            "primaryUsersName": "New User",
-            "secondaryApproval": true,
-            "secondaryHandle": "user_2_profile_2_handle_usr2hndl",
-            "secondaryName": "user_2_profile_2_name_Social",
-            "secondaryProfileId": "5b58ff7b61189a287b1f9aee",
-            "secondaryUsersName": "User",
-            "state": "COMPLETE",
-            "id": "5b5905fa61189a287b1f9af2"
-        },
-        {
-            "primaryApproval": true,
-            "primaryHandle": "user_2_profile_2_handle_usr2hndl",
-            "primaryName": "user_2_profile_2_name_Social",
-            "primaryProfileId": "5b58ff7b61189a287b1f9aee",
-            "primaryUsersName": "User",
-            "secondaryApproval": false,
-            "state": "PENDING",
-            "id": "5b59061161189a287b1f9af3"
+            "transaction": {
+                "primaryApproval": true,
+                "primaryHandle": "user_1_profile_1_handle_usr1hndl",
+                "primaryName": "user_1_profile_1_name_Social",
+                "primaryProfileId": "5b5dd88e15f24630a8258cb0",
+                "primaryUsersName": "User",
+                "primaryUser": "user_1_ID",
+                "secondaryApproval": true,
+                "secondaryHandle": "user_1_psrofile_1_handle_usr1hndl",
+                "secondaryName": "user_1_profile_1_name_Social",
+                "secondaryProfileId": "5b5dd8ea15f24630a8258cb3",
+                "secondaryUsersName": "User",
+                "secondaryUser": "user_2_ID",
+                "state": "COMPLETE",
+                "createdAt": "2018-07-29T15:09:58.695Z",
+                "updatedAt": "2018-07-29T15:11:41.845Z",
+                "id": "5b5dd8c615f24630a8258cb1"
+            },
+            "primaryProfile": {
+                "handle": "user_1_profile_1_handle_usr1hndl",
+                "profileName": "user_1_profile_1_name_Social",
+                "usersName": "User",
+                "user": "user_1_ID",
+                "accounts": {
+                    "Email": {
+                        "ranking": 1,
+                        "handle": "user1@gmail.com"
+                    },
+                    "instagram": {
+                        "ranking": 2,
+                        "handle": "user1_insta"
+                    }
+                },
+                "createdAt": "2018-07-29T15:09:02.056Z",
+                "updatedAt": "2018-07-29T15:09:02.056Z"
+            },
+            "secondaryProfile": {
+                "handle": "user_1_psrofile_1_handle_usr1hndl",
+                "profileName": "user_1_profile_1_name_Social",
+                "usersName": "User",
+                "user": "user_2_ID",
+                "accounts": {
+                    "Email": {
+                        "ranking": 1,
+                        "handle": "user1@gmail.com"
+                    },
+                    "instagram": {
+                        "ranking": 2,
+                        "handle": "user1_insta"
+                    }
+                },
+                "createdAt": "2018-07-29T15:10:34.687Z",
+                "updatedAt": "2018-07-29T15:10:34.687Z"
+            },
+            "userIs": "SECONDARY"
         }
     ]
 }
